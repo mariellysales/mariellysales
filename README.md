@@ -18,7 +18,6 @@ I work from the database to the interface: third-party API integrations (WhatsAp
 ### 📌 Projects
 
 - **[CRO Previne](https://github.com/mariellysales/projeto-cro)** — React website for an oral cancer prevention platform built for the City of Londrina's Health Department. Selected in 2026 by Brazil's Ministry of Health for its Observatory of Good Practices in Primary Care. Built as part of a small dev team. [croprevine.org.br](https://www.croprevine.org.br)
-- **[AniverTag](https://github.com/mariellysales/anivertag-frontend)** — Contact registration and address label printing system, with a Laravel API and a React front end.
 
 Most of my professional work lives in private company repositories.
 
